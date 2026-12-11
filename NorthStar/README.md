@@ -2,7 +2,7 @@
 
 A Cisco Packet Tracer project that connects a headquarters and two branch offices over a serial WAN, with redundancy at HQ and layered security across the network.
 
-![Topology](screenshots/Topology.png)
+![Topology](Screenshots/Topology.png)
 
 ## Overview
 
