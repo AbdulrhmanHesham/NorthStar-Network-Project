@@ -86,7 +86,6 @@ Other checks: SSH allowed from the management network and refused elsewhere, gue
 ├── README.md
 ├── NorthStar_Network_Project.pdf    Full report with tables, test log and troubleshooting record
 ├── northstar.pkt                    Packet Tracer project file
-├── configs/                         Device running configs (optional)
 └── docs/screenshots/                Topology and test screenshots
 ```
 
@@ -97,10 +96,6 @@ Other checks: SSH allowed from the management network and refused elsewhere, gue
 3. If the backup links (Fa0/24 on HQ-AS1 and HQ-AS2) show as forwarding, bounce them with `shutdown` and `no shutdown`.
 4. Verify with `show ip ospf neighbor`, `show standby brief` and `show etherchannel summary`.
 5. SSH to the devices from the Management PC (10.1.99.50), using the `admin` or `helpdesk` account.
-
-## Credentials
-
-This is a lab project. Change the account passwords before reusing any of these configurations outside a lab.
 
 ## Author
 
