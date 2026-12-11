@@ -86,7 +86,7 @@ Other checks: SSH allowed from the management network and refused elsewhere, gue
 ├── README.md
 ├── NorthStar_Network_Project.pdf    Full report with tables, test log and troubleshooting record
 ├── northstar.pkt                    Packet Tracer project file
-└── docs/screenshots/                Topology and test screenshots
+└── Screenshots/                Topology and test screenshots
 ```
 
 ## How to use
